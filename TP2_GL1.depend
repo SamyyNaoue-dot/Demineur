@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1775725864 source:c:\users\naoue\desktop\univ lille\m1 ase\génie logiciel 1\tp2_gl1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
